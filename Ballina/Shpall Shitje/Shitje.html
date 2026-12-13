@@ -4,29 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="Ballina.css">
+    <link rel="stylesheet" href="Shitje.css">
 </head>
 <body>
   <header>
     <h1>MedTech</h1>
     <nav>
       <ul>
-        <li><a>Ballina</a></li>
-        <li><a href="produktet.html">Produktet</a></li>
-        <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+        <li><a href="../Ballina.html">Ballina</a></li>
+        <li><a>Produktet</a></li>
+        <li><a>Rreth Nesh</a></li>
         
       </ul>
     </nav>
   </header>
      
 <main>
-
-              <h1>Shpall shitje </h1>   
+   
+                
               
               <form>
+                 <h1>Shpalle shitje </h1>
                  <input type="text" placeholder="Emri i produktit">
                  <select name="Kategoria" id="kategoria">
-                     <option value=""> Zgjidh kategorine </option>
+                     <option value="" disabled> Zgjidh kategorine </option>
                      <option > Analizer Biokimike </option>  
                      <option > Analizer Hematologjik </option>
                      <option > Analizer Urologjik </option>
@@ -38,22 +39,27 @@
 
 
                  </select>
-                     
+                     <input type="file" accept="image/*">
                  <input type="text" placeholder="Marka">
-                 <input type="text" name="Modeli">
-                <input type="number" name="Cmimi">
-                <label class="option">
-            <input type="radio" name="condition" value="new">
-            <span>E re</span>
-        </label>
+                 <input type="text" placeholder="Modeli" >
+                <input type="number" placeholder="Cmimi">
+                <div class="condition-options">
+    <label class="option">
+        <input type="radio" name="condition" value="new">
+        <span>E re</span>
+    </label>
 
-        <label class="option">
-            <input type="radio" name="condition" value="used">
-            <span>E vjeter</span>
-        </label>
+    <label class="option">
+        <input type="radio" name="condition" value="used">
+        <span>E përdorur</span>
+    </label>
+</div>
         <textarea placeholder="Pershkrimi"></textarea>
+                   <button>Perfundo
 
 
+                   </button>
+              
               </form>
 
 
