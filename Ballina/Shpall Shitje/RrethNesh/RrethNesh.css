@@ -31,7 +31,8 @@ main a {
     display: flex;
     text-decoration: none;
     justify-content: space-around;
-    color:#ffffff
+    color:#ffffff;
+    
 
 }
 header {
