@@ -25,11 +25,40 @@ body img {
 
 header {
     width: 100%;
-    padding: 20px 40px;
-    background-color: #158594;
+    padding: 15px 40px;
+    background: linear-gradient(90deg,#106b78,#158594);
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    box-shadow: 0 3px 10px rgba(0,0,0, 0.15);
+    justify-content: center;
+    gap: 12px;
+    position: relative;
+    z-index: 2;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 12px;
+
+}
+
+.logo img {
+   width: 75px;
+   height: 75px;
+   object-fit: contain;
+   border-radius: 0;
+   position: static;
+   filter: none;
+
+}
+
+.logo h1 {
+    color: white;
+    font-size: 29px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    
 }
 
 header h1 {
