@@ -93,7 +93,7 @@ footer {
     margin-top: auto;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
     header {
         flex-direction: column;
         gap: 20px;

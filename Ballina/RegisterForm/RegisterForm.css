@@ -118,6 +118,7 @@ main {
 #login-section input[type="text"],
 #login-section input[type="password"],
 #login-section input[type="email"], 
+#login-section input[type="number"], 
 #login-section  select{
     padding: 11px 12px;
     border: 1px solid #b8c7d9;
@@ -128,6 +129,7 @@ main {
 #login-section input[type="text"]:focus,
 #login-section input[type="password"]:focus,
 #login-section input[type="email"]:focus,
+#login-section input[type="number"]:focus,
 #login-section select :focus{
     outline: none;
     border-color: #158594;
@@ -173,7 +175,7 @@ footer {
     font-size: 15px;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
     header {
         flex-direction: column;
         gap: 20px;

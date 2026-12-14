@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+}
+
+header {
+    width: 100%;
+    padding: 20px 40px;
+    background-color: #158594;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: white;
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #d9ffe9;
+}
+
+body{
+      min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    padding: 15px;
+  }
+
+.left {
+
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 15px;
+    
+    
+    
+}
+
+.left img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+}
+
+.right {
+    width: 60%;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid black;
+    border-radius: 15px;
+   
+    gap: 40px;
+    
+}
+.right , .left{
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+      gap: 20px;
+}
+
+
+
+.right h1 {
+    font-size: 30px;
+    color: #158594;
+    justify-content: flex-start;
+}
+
+.right p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.Cmimi , .Shporta {
+     max-width: 130px;
+    border: 1px solid black;
+    padding: 10px;
+    display: flex;
+    justify-content: flex-start;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+    background-color: rgb(140, 233, 186);}
+
+.Gmail , .Phone{
+    width: 100%;
+    max-width: 315px;
+    height: 60px;
+    border-radius: 15px;
+
+}
+.Butonat{
+     display: flex;
+    gap: 15px;
+    
+   
+}
+   .Butonat button {
+     width: 50%;
+    height: 60px;
+    cursor: pointer;
+    
+    
+}
+
+
+footer {
+    width: 100%;
+    padding: 20px;
+    background-color: #158594;
+    color: white;
+    text-align: center;
+    font-size: 15px;
+      width: 100%;
+    flex-shrink: 0;
+    margin-top: auto;
+
+    margin-top: auto;
+}
+.Pershkrimi{
+    border: 1px solid black;
+    padding: 30px;
+    display: flex;
+    justify-content: flex-start;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+
+}
+.Cmimi{
+    max-width: 130px;
+        border: 1px solid black;
+    padding: 10px;
+    display: flex;
+    justify-content: flex-start;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+     background-color: rgb(140, 233, 186);
+}
+
+.Titulli h1{
+    text-shadow: 0 0 15px rgba(0, 0, 0, 0.25);
+}
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+  main {
+        flex-direction: column;
+    }
+
+    .left, .right {
+        width: 100%;
+    }
+
+}
