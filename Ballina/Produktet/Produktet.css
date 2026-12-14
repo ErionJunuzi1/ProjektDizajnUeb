@@ -185,5 +185,6 @@ footer {
     .produkti {
         width: 100%;
         max-width: 340px;
+        min-height: 380px;
     }
 }

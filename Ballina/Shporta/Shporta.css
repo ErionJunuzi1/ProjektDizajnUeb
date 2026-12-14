@@ -1,0 +1,315 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+
+}
+
+header {
+    width: 100%;
+    padding: 20px 40px;
+    background-color: #158594;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: white;
+    font-size: 28px;
+
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+
+}
+
+nav ul li a:hover {
+    color:#d9ffe9
+
+}
+
+main {
+    flex: 1;
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+
+}
+
+main h2 {
+    color:#158594;
+    font-size: 30px;
+    margin-bottom: 10px;
+
+}
+
+.description {
+    color: #777;
+    margin-bottom: 30px;
+
+}
+
+.cart-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    align-items: start;
+
+}
+
+.cart-products h3 {
+    color: #158594;
+    margin-bottom: 20px;
+
+}
+
+.produkti {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+
+}
+
+.product:last-child {
+    border-bottom: none;
+
+}
+
+.produkti img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+
+}
+
+.produkti-info {
+    flex: 1;
+
+}
+
+.produkti-info h4 {
+    color: #333;
+    margin-bottom:  8px;
+    font-size: 16px;
+
+}
+
+.produkti-info p {
+    color: #777;
+    font-size: 14px;
+
+}
+
+.produkti-info .qmimi {
+    color: #158594;
+    font-weight: bold;
+    margin-top: 8px;
+
+}
+
+.quantity {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 14px;
+
+}
+
+.quantity input {
+    width: 60px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+}
+
+.quantity input:focus {
+    outline: 1px solid #158594;
+    border-color: #158594;
+
+}
+
+.total {
+    color: #158594;
+    font-weight: bold;
+    min-width: 65px;
+
+}
+
+.remove {
+    background-color: white;
+    color: #158594;
+    border: 1px solid #158594;
+    padding: 9px 13px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+.remove:hover {
+    background-color: #158594;
+    color: white;
+
+}
+
+.summary {
+    padding: 25px;
+    border: 1px solid #158594;
+    border-radius: 8px;
+
+}
+
+.summary h3 {
+    color: #158594;
+    margin-bottom: 25px;
+
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    color: #555;
+    font-size: 15px;
+
+}
+
+.summary hr {
+    border: none;
+    border-top: 1px solid #ddd;
+
+}
+
+.final {
+    color: #158594;
+    font-size: 19px;
+    font-weight: bold;
+    margin-top: 20px;
+
+}
+
+.checkout {
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    background-color: #158594;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+.checkout:hover {
+    background-color: #106c78;
+
+}
+
+.continue {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: #158594;
+    text-decoration: none;
+
+}
+
+.continue.hover {
+    text-decoration: underline;
+    
+}
+
+
+footer {
+    width: 100%;
+    padding: 20px;
+    background-color: #158594;
+    color: white;
+    text-align: center;
+    font-size: 15px;
+
+}
+
+
+@media (max-width: 900px) {
+
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+
+    }
+     
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+
+    }
+
+    .cart-container {
+        grid-template-columns: 1fr;
+
+    }
+
+    .produkti {
+        flex-wrap: wrap;
+
+    }
+
+}
+
+@media (max-width: 550px) {
+    
+    main {
+        width: 95%;
+
+    }
+
+    main h2 {
+        font-size: 25px;
+
+    }
+
+    .produkti {
+        gap: 12px;
+
+    }
+
+    .produkti img {
+        width: 70px;
+        height: 70px;
+
+    }
+
+    .produkti-info {
+        min-width: 130px;
+
+    }
+}
