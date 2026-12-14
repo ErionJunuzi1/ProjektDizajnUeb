@@ -84,7 +84,7 @@ main h2 {
 
 }
 
-.produkti {
+.product {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -98,32 +98,32 @@ main h2 {
 
 }
 
-.produkti img {
+.product img {
     width: 90px;
     height: 90px;
     object-fit: contain;
 
 }
 
-.produkti-info {
+.product-info {
     flex: 1;
 
 }
 
-.produkti-info h4 {
+.product-info h4 {
     color: #333;
     margin-bottom:  8px;
     font-size: 16px;
 
 }
 
-.produkti-info p {
+.product-info p {
     color: #777;
     font-size: 14px;
 
 }
 
-.produkti-info .qmimi {
+.product-info .price {
     color: #158594;
     font-weight: bold;
     margin-top: 8px;
@@ -239,7 +239,7 @@ main h2 {
 
 }
 
-.continue.hover {
+.continue:hover {
     text-decoration: underline;
     
 }
@@ -278,7 +278,7 @@ footer {
 
     }
 
-    .produkti {
+    .product {
         flex-wrap: wrap;
 
     }
