@@ -108,15 +108,20 @@ main {
     line-height: 1.7;
 }
 
-.Cmimi , .Shporta {
-     max-width: 130px;
+.Cmimi  {
+     max-width: 450px;
     border: 1px solid black;
     padding: 10px;
     display: flex;
-    justify-content: flex-start;
+    margin: 0 auto;
+    align-self: center;
     border-radius: 15px;
     box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
-    background-color: rgb(140, 233, 186);}
+    background-color:#158594
+
+}
+
+
 
 .Gmail , .Phone{
     width: 100%;
@@ -124,6 +129,22 @@ main {
     height: 60px;
     border-radius: 15px;
 
+}
+.button-shporta{
+     padding: 13px 25px;
+    background-color: #158594;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button-shporta:hover{
+    background-color: #106b77;
+    transform: scale(1.04);
 }
 .Butonat{
      display: flex;
@@ -163,14 +184,15 @@ footer {
 
 }
 .Cmimi{
-    max-width: 130px;
+    max-width: 400px;
         border: 1px solid black;
     padding: 10px;
     display: flex;
     justify-content: flex-start;
     border-radius: 15px;
     box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
-     background-color: rgb(140, 233, 186);
+     background-color: #158594;
+     color: #ffffff;
 }
 
 .Titulli h1{
